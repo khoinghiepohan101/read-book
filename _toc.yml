@@ -1,0 +1,36 @@
+format: jb-book
+root: intro
+parts:
+  - caption: Lời dẫn
+    chapters:
+      - file: 01-loi-dan
+  - caption: Bối cảnh
+    chapters:
+      - file: 02-boi-canh/1-thuc-trang-khoi-nghiep-han
+      - file: 02-boi-canh/2-co-hoi-va-thach-thuc
+      - file: 02-boi-canh/3-moi-truong-phap-ly
+  - caption: Chuẩn bị
+    chapters:
+      - file: 03-chuan-bi/1-y-tuong-kinh-doanh
+      - file: 03-chuan-bi/2-thi-truong-muc-tieu
+      - file: 03-chuan-bi/3-von-va-tai-chinh
+      - file: 03-chuan-bi/4-dong-sang-lap
+  - caption: Hành trình khởi nghiệp
+    chapters:
+      - file: 04-hanh-trinh/1-dang-ky-cong-ty
+      - file: 04-hanh-trinh/2-xay-dung-san-pham
+      - file: 04-hanh-trinh/3-tiep-can-khach-hang
+      - file: 04-hanh-trinh/4-goi-von
+  - caption: Loại hình startup
+    chapters:
+      - file: 05-loai-hinh/1-startup-cong-nghe
+      - file: 05-loai-hinh/2-startup-dich-vu
+      - file: 05-loai-hinh/3-startup-xa-hoi
+  - caption: Case studies
+    chapters:
+      - file: 06-case-studies/1-kbeauty-connect
+      - file: 06-case-studies/2-fingrow
+      - file: 06-case-studies/3-hantrade-global
+      - file: 06-case-studies/4-medvision
+      - file: 06-case-studies/5-kmarketgo
+      - file: 06-case-studies/6-klogitech

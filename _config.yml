@@ -1,0 +1,8 @@
+title: Khởi nghiệp ở Hàn 101
+author: The Viet Alunet
+copyright: "2025"
+logo: assets/img/home1-img.png
+execute:
+  execute_notebooks: off
+html:
+  favicon: assets/img/home1-img.png
